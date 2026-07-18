@@ -1,4 +1,4 @@
-# QuickByte SQL Portfolio — Managing a 13-Branch Fast Food Chain
+# SQL Portfolio — Managing a 13-Branch Fast Food Chain
 
 A complete, runnable SQL portfolio project built around a fictional 13-branch
 fast food chain, **QuickByte Burger Co.**, operating across Germany. Every
@@ -106,9 +106,4 @@ running it against a live PostgreSQL instance end-to-end before committing —
 the discipline of verifying AI-assisted code, not just trusting it, is itself
 part of demonstrating SQL competence.
 
-## About me
 
-I'm Madhumitha, an M.Sc. Computer Science graduate (TU Clausthal, 2026)
-job-hunting for Data Analyst / Data Engineer / BI Developer roles in Germany.
-This repo is part of my application portfolio alongside my resume and cover
-letters. Feel free to connect on [GitHub](https://github.com/Madhumithak7).
