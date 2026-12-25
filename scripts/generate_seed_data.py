@@ -13,7 +13,8 @@ from datetime import datetime, timedelta
 
 random.seed(42)  # reproducible output
 
-OUT_PATH = "../seed/02_seed_data.sql"
+from pathlib import Path
+OUT_PATH = Path(__file__).resolve().parents[1] / "seed" / "02_seed_data.sql"
 
 lines = []
 lines.append("SET search_path TO quickbyte;\n")
